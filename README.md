@@ -1,9 +1,9 @@
 💬 rTechCoding-Style Real 3D Emoji Chat
-
+ 
 A lightweight, zero-dependency, single-file web chat interface built with HTML5, CSS3, and Vanilla JavaScript that replicates the authentic Instagram Direct Message (DM) emoji experience across all platforms (Windows, Linux, macOS, Android, and iOS).
 
 ✨ Key Features
-
+ 
 🍎 True 3D Apple/iOS Emojis Everywhere: Automatically converts standard Unicode emojis into high-resolution 3D glossy Apple emoji assets so users on Windows or Android see the exact same crisp visuals as iOS users.
 
 🔍 Jumbo Standalone Emojis: Sending 1 to 4 emojis without text renders them at 54px with a drop-shadow and pop-in animation—without a message bubble background.

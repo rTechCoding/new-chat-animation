@@ -1,5 +1,5 @@
-💬 rTechCoding-Style Real 3D Emoji Chat
- 
+💬 rTechCoding-Style Real 3D Emoji Chat 
+  
 A lightweight, zero-dependency, single-file web chat interface built with HTML5, CSS3, and Vanilla JavaScript that replicates the authentic Instagram Direct Message (DM) emoji experience across all platforms (Windows, Linux, macOS, Android, and iOS).
 
 ✨ Key Features
